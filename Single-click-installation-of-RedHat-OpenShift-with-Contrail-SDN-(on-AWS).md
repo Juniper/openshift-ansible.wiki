@@ -7,9 +7,13 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 * Red Hat OpenShift Origin v3.7
 * Contrail Networking CNI 5.0
 
-# Installation
+# Prerequisites
 
 * [Create](https://portal.aws.amazon.com/billing/signup#/start) an AWS account if you dont't have one. If you have  one, then login to the AWS dashboard
+
+* [Subscribe](https://aws.amazon.com/marketplace/pp/B00O7WM7QW) to CentOS AMI on AWS marketplace
+
+# Installation
 
 * Click on the button below to launch the stack in AWS
 
