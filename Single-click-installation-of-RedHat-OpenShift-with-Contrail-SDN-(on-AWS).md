@@ -9,7 +9,7 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
 # Prerequisites
 
-* [Create](https://portal.aws.amazon.com/billing/signup#/start) an AWS account if you dont't have one. If you have  one, then login to the AWS dashboard
+* [Create](https://portal.aws.amazon.com/billing/signup#/start) an AWS account if you don't have one. Else [Login](https://aws.amazon.com/console/)
 
 * [Subscribe](https://aws.amazon.com/marketplace/pp/B00O7WM7QW) to CentOS AMI on AWS marketplace
 
