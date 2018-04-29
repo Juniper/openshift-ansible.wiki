@@ -78,6 +78,12 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
        (master-instance)# oadm policy add-cluster-role-to-user cluster-admin admin
        (master-instance)# htpasswd /etc/origin/master/htpasswd admin
 
+* Run post-install validations
+
+       (master-instance)# docker restart $(docker ps | grep -i kube-man | cut -d " " -f1 | head -1)
+       (master-instance)# ssh root@$(oc get nodes  | grep -i " Ready" | cut -d " " -f1) iptables -I INPUT 4 -j ACCEPT
+       (master-instance)# oc get pods -n kube-system -o wide
+
 * Login to the dashboards (WebUI) of both OpenShift & Contrail. The URL's are listed in the **Outputs** tab of AWS CloudFormation
 
   ![openshift-webui](https://github.com/savithruml/cloud-ops/blob/master/aws/cloudformation/openshift/images/6-openshift-webui.png)
