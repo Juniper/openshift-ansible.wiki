@@ -110,6 +110,12 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
   ![contrail-status](https://github.com/savithruml/cloud-ops/blob/master/aws/cloudformation/openshift/images/9-contrail-status.png)
 
+* Enable SNAT on the pod network, by logging into Contrail dashboard
+
+      **_Contrail Dashboard > Configure > Networking > Networks > default-domain > default> k8s-default-pod-network_**
+
+  ![enable-snat](https://github.com/savithruml/cloud-ops/blob/master/aws/cloudformation/openshift/images/10-enable-snat.jpg)
+
 * Try launching an application using OpenShift dashboard. Follow the example video below
 
   [![Build automated scale-out applications using OpenShift & Contrail SDN](https://github.com/savithruml/cloud-ops/blob/master/aws/cloudformation/openshift/images/5-build-example.jpg)](https://www.youtube.com/watch?v=lvR3oTX5Ra0)
