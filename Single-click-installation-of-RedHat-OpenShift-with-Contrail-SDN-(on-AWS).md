@@ -116,6 +116,9 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
   ![enable-snat](https://github.com/savithruml/cloud-ops/blob/master/aws/cloudformation/openshift/images/10-enable-snat.jpg)
 
-* Try launching an application using OpenShift dashboard. Follow the example video below
+* Try out the labs
 
-  [![Build automated scale-out applications using OpenShift & Contrail SDN](https://github.com/savithruml/cloud-ops/blob/master/aws/cloudformation/openshift/images/5-build-example.jpg)](https://www.youtube.com/watch?v=lvR3oTX5Ra0)
+    1. [LAB-1: Build/test/deploy highly scalable applications using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-1-openshift-build.pdf)
+    2. [LAB-2: Expose highly scalable applications using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-1-openshift-build.pdf)
+    3. [LAB-2: Secure highly scalable applications at microservices level using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-1-openshift-build.pdf)
+    4. [LAB-4: Secure highly scalable applications at namespace level using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-1-openshift-build.pdf)
