@@ -112,7 +112,7 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
 * Enable SNAT on the pod network, by logging into Contrail dashboard
 
-      **_Contrail Dashboard > Configure > Networking > Networks > default-domain > default> k8s-default-pod-network_**
+    **_Contrail Dashboard > Configure > Networking > Networks > default-domain > default> k8s-default-pod-network_**
 
   ![enable-snat](https://github.com/savithruml/cloud-ops/blob/master/aws/cloudformation/openshift/images/10-enable-snat.jpg)
 
