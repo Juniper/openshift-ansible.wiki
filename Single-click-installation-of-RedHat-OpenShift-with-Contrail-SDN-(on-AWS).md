@@ -54,16 +54,17 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
        ContrailBuild:
          Description: Contrail build information
-         Default: latest
+         Default: 5.0
 
        ContrailRegistry:
-       Description: Registry to pull Contrail containers
+         Description: Registry to pull Contrail containers
+         Default: hub.juniper.net/contrail
     
        ContrailRegistryUsername:
-       Description: Registry username
+         Description: Registry username
     
        ContrailRegistryPassword:
-       Description: Registry password
+         Description: Registry password
 
 * Wait for the stack to complete. You can monitor the resource creation by clicking on the **Events** tab
   
