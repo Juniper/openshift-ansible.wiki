@@ -56,6 +56,15 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
          Description: Contrail build information
          Default: latest
 
+       ContrailRegistry:
+       Description: Registry to pull Contrail containers
+    
+       ContrailRegistryUsername:
+       Description: Registry username
+    
+       ContrailRegistryPassword:
+       Description: Registry password
+
 * Wait for the stack to complete. You can monitor the resource creation by clicking on the **Events** tab
   
   ![monitor-stack](https://github.com/savithruml/cloud-ops/blob/master/aws/cloudformation/openshift/images/2-monitor.jpg)
