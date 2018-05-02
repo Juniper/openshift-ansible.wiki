@@ -13,6 +13,8 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
 * [Subscribe](https://aws.amazon.com/marketplace/pp/B00O7WM7QW) to CentOS AMI on AWS marketplace
 
+* [Create](https://github.com/join) a GitHub account if you don't have one. Else [Login](https://github.com/login)
+
 # Installation
 
 * Click on the button below to launch the stack in AWS
