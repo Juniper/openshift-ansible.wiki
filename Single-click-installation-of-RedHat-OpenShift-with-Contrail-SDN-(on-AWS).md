@@ -118,7 +118,7 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
 * Try out the labs
 
-    1. [LAB-1: Build/test/deploy highly scalable applications using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-1-openshift-build.pdf)
-    2. [LAB-2: Expose highly scalable applications using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-2-openshift-ingress.pdf)
-    3. [LAB-2: Secure highly scalable applications at microservices level using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-2-openshift-security-policy.pdf)
+    1. [LAB-1: Build/test/deploy highly scalable applications using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-1-openshift-build-highres.pdf)
+    2. [LAB-2: Expose highly scalable applications using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-2-openshift-ingress-highres.pdf)
+    3. [LAB-3: Secure highly scalable applications at microservices level using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-3-openshift-network-policy-highres.pdf)
     4. [LAB-4: Secure highly scalable applications at namespace level using OpenShift](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-1-openshift-security-namespace.pdf)
