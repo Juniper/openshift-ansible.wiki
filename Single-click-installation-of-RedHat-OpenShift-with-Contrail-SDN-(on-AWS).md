@@ -107,7 +107,7 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
   ![enable-snat](https://github.com/savithruml/cloud-ops/blob/master/aws/cloudformation/openshift/images/10-enable-snat.jpg)
 
-* Try out the labs
+* Try the below labs
 
     1. [LAB-1: Build/test/deploy highly scalable apps using OpenShift & Contrail SDN](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-1-openshift-build-highres.pdf)
     2. [LAB-2: Expose highly scalable apps using OpenShift & Contrail SDN](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-2-openshift-ingress-highres.pdf)
