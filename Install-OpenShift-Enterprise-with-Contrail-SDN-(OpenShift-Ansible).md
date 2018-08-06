@@ -1,3 +1,5 @@
+# ==========DEPRICATED==========
+## PLEASE REFER TO NEW DOCS: [LINK](https://github.com/Juniper/contrail-kubernetes-docs/tree/master/install/openshift)
 # OpenShift Enterprise 3.7
 
 ![openshift-contrail-banner](https://github.com/savithruml/openshift-contrail/blob/master/images/openshift-contrail-banner.png)
