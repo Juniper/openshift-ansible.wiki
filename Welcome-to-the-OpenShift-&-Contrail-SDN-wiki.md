@@ -1,3 +1,6 @@
+# ==========DEPRICATED==========
+## PLEASE REFER TO NEW DOCS: [LINK](https://github.com/Juniper/contrail-kubernetes-docs/tree/master/install/openshift)
+
 # INSTALL
 
 * [Quick install of OpenShift + Contrail SDN (1 Master + 1 Minion) on AWS](https://github.com/Juniper/openshift-ansible/wiki/Single-click-installation-of-RedHat-OpenShift-with-Contrail-SDN-(on-AWS))
