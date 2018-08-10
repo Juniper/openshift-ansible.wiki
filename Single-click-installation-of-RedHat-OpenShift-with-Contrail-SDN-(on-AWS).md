@@ -19,7 +19,7 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
 * Click on the button below to launch the stack in AWS
 
-     <a href="https://us-west-1.console.aws.amazon.com/cloudformation/home?region=us-west-1#/stacks/create/review?filter=active&templateURL=https:%2F%2Fs3-us-west-1.amazonaws.com%2Fcontrail-dev-ops%2Fopenshift-contrail-stack-5.yaml&stackName=openshift-stack" target="_blank"><img alt="Launch Stack" src="https://cdn.rawgit.com/buildkite/cloudformation-launch-stack-button-svg/master/launch-stack.svg"></a>
+     <a href="https://us-west-1.console.aws.amazon.com/cloudformation/home?region=us-west-1#/stacks/create/review?filter=active&templateURL=https://s3-us-west-1.amazonaws.com/contrail-k8-501/openshift-contrail-stack-5.yaml&stackName=openshift-stack" target="_blank"><img alt="Launch Stack" src="https://cdn.rawgit.com/buildkite/cloudformation-launch-stack-button-svg/master/launch-stack.svg"></a>
 
 * Once you click on the button, you will be navigated to AWS CloudFormation page. Enter the parameters
 
