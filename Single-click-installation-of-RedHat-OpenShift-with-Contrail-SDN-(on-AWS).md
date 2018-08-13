@@ -4,8 +4,8 @@ This tutorial walks you through the installation of Red Hat OpenShift container 
 
 It leverages AWS's CloudFormation to launch the stack & takes approximately 30 min for the total installation to complete. The stack builds
 
-* Red Hat OpenShift Origin v3.7
-* Contrail Networking CNI 5.0
+* Red Hat OpenShift Origin v3.9
+* Contrail Networking CNI 5.1
 
 # Prerequisites
 
