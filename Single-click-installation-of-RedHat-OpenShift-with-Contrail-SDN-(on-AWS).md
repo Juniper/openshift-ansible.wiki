@@ -111,6 +111,6 @@ It leverages AWS's CloudFormation to launch the stack & takes approximately 30 m
 
     1. [LAB-1: Build/test/deploy highly scalable apps using OpenShift & Contrail SDN](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-1-openshift-build.pdf)
 
-Homework:
+* Try the below Homework at leisure:
     2. [HW-1: Expose highly scalable apps using OpenShift & Contrail SDN](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-2-openshift-ingress.pdf)
     3. [HW-2: Secure highly scalable apps using OpenShift & Contrail SDN](https://s3-us-west-1.amazonaws.com/contrail-labs/usecase-3-openshift-network-policy.pdf)
