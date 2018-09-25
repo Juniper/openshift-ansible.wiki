@@ -6,6 +6,12 @@ Disclaimer2: > This is document enlist steps for fresh deployments of OSE3.9 wit
  
 1> Clone the Openshift 3.9 Deployer from the Juniper git repo to a new directory (say foo) 
 
+```
+mkdir foo
+cd foo
+git clone https://github.com/Juniper/openshift-ansible.git -b release-3.9-contrail
+```
+
 2> Now copy contrail_master and contrail_nodes folder from the foo/openshift-ansible/roles directory to the roles directory of your openshift-ansible deployer
 ```bash
 cp -r foo/openshift-ansible/roles/contrail_master my_openshift-ansible/roles/.
