@@ -13,7 +13,7 @@ cp -r foo/openshift-ansible/roles/contrail_node my_openshift-ansible/roles/.
 ```
 3> Now add the following Patch to openshift_master playbook to ensure the contrail_master role gets executed 
 
-````
+```
 file openshift-ansible/playbooks/openshift-master/private/config.yml
 
   >>> Snippet of Code to be added >>>
