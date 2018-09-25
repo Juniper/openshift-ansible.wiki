@@ -18,8 +18,6 @@ file openshift-ansible/playbooks/openshift-master/private/config.yml
 
   >>> Snippet of Code to be added >>>
 
-  >>>- role: calico_master
-  >>>  when: openshift_use_calico | default(false) | bool
   - role: contrail_master
     when: openshift_use_contrail | default(false) | bool
 ```
@@ -29,15 +27,12 @@ file openshift-ansible/playbooks/openshift-master/private/config.yml
 
   >>Snippet of code to be added >>>> 
 
- >>> # Create group for kuryr nodes
- >>> - group_by:
- >>>     key: oo_nodes_use_{{ (openshift_use_kuryr | default(False)) | ternary('kuryr','nothing') }}
- >>>   changed_when: False
+
   # Create group for contrail nodes
   - group_by:
       key: oo_nodes_use_{{ (openshift_use_contrail | default(False)) | ternary('contrail','nothing') }}
     changed_when: False
-
+  # Add this task to end of the playbook. 
 - name: Additional node config
   hosts: oo_nodes_use_contrail
   roles:
