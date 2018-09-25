@@ -27,9 +27,9 @@ file openshift-ansible/playbooks/openshift-master/private/config.yml
 ```
  file openshift-ansible/playbooks/openshift-node/private/additional_config.yml
 
-  >>Snippet pf code to be added >>>> 
+  >>Snippet of code to be added >>>> 
 
-    >>> # Create group for kuryr nodes
+ >>> # Create group for kuryr nodes
  >>> - group_by:
  >>>     key: oo_nodes_use_{{ (openshift_use_kuryr | default(False)) | ternary('kuryr','nothing') }}
  >>>   changed_when: False
@@ -37,10 +37,6 @@ file openshift-ansible/playbooks/openshift-master/private/config.yml
   - group_by:
       key: oo_nodes_use_{{ (openshift_use_contrail | default(False)) | ternary('contrail','nothing') }}
     changed_when: False
-
->>>      name: kuryr
->>>      tasks_from: node
->>>    when: openshift_use_kuryr | default(false) | bool
 
 - name: Additional node config
   hosts: oo_nodes_use_contrail
